@@ -1,10 +1,10 @@
 # 🤿 Sunken Secrets: The Treasure Of The Three Keys
 
-[<img src="Screenshot.png" alt="Sunken Secrets gameplay: a shark swimming over the sea floor beside a shipwreck" width="100%">](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
+[<img src=".github/readme-header.webp" alt="Sunken Secrets gameplay: a shark swimming over the sea floor beside a shipwreck" width="100%">](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
 
-[![Download for Windows](https://img.shields.io/badge/download-Windows-2ea44f?style=for-the-badge)](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
-![Engine: Unity](https://img.shields.io/badge/engine-Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
-![Language: C#](https://img.shields.io/badge/language-C%23-512BD4?style=for-the-badge)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/download-Windows.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuDownload"><img src="https://shieldcn.dev/badge/download-Windows.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuDownload" alt="Download for Windows"></picture>](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/engine-Unity.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=unity"><img src="https://shieldcn.dev/badge/engine-Unity.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=unity" alt="Engine: Unity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/language-C%23.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=ri:LuCode"><img src="https://shieldcn.dev/badge/language-C%23.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=ri:LuCode" alt="Language: C#"></picture>
 
 ---
 
