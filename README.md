@@ -1,6 +1,6 @@
 # Sunken Secrets: The Treasure Of The Three Keys
 
-<a href="https://play.unity.com/mg/other/online-build-3" target="_blank" rel="noreferrer"> 
+<a href="https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest" target="_blank" rel="noreferrer"> 
   <img height="400" src="Screenshot.png">
 </a>
 
@@ -20,8 +20,8 @@ This repository contains the code for an immersive underwater game I made using 
 
 - **Assets**: Contains all the assets used in the game such as models, textures, sounds, etc.
 - **Game Scripts**: Contains the C# scripts that control the game mechanics.
-- **Playable Version (Desktop Build)**: A desktop version of the game that can be downloaded and played.
-- **Playable Version (Online Build)**: An online version of the game that can be deployed to the browser (see repository link at top).
+- **Playable Version (Desktop Build)**: A desktop version of the game for Windows. Get the ready-to-play zip from the [latest release](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest).
+- **Playable Version (Online Build)**: An online version of the game that can be deployed to the browser. It isn't hosted online right now.
 - **Artist Statement**: A document containing a short and creative showcase overview statement about the game.
 - **Sunken Treasure Game Design Document**: The game design document for Sunken Secrets: The Treasure Of The Three Keys.
 
