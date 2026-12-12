@@ -1,8 +1,6 @@
 # 🤿 Sunken Secrets: The Treasure Of The Three Keys
 
-<a href="https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest">
-  <img src="Screenshot.png" alt="Sunken Secrets gameplay: a shark swimming over the sea floor beside a shipwreck" width="100%">
-</a>
+[<img src="Screenshot.png" alt="Sunken Secrets gameplay: a shark swimming over the sea floor beside a shipwreck" width="100%">](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
 
 [![Download for Windows](https://img.shields.io/badge/download-Windows-2ea44f?style=for-the-badge)](https://github.com/AbdulDevHub/Sunken-Secrets/releases/latest)
 ![Engine: Unity](https://img.shields.io/badge/engine-Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
