@@ -47,3 +47,4 @@ This repository contains the code for an immersive underwater treasure hunting g
 | [Playable Version (Online Build)](Playable%20Version%20%28Online%20Build%29) | A version that can be deployed to the browser. It isn't hosted online right now |
 | [Artist Statement](Artist%20Statement.pdf) | A short, creative overview of the game |
 | [Game Design Document](Sunken%20Treasure%20Game%20Design%20Document.pdf) | The full design document |
+| [360° Video](360%20Video.mp4) | A one-minute swim through an early version of the sea floor. Open it in a player that supports 360° video, such as VLC, and drag to look around |
